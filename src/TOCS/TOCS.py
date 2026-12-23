@@ -247,7 +247,7 @@ class Device:
             time.sleep(2)
 
             self.find_and_click(self.path_msadd)
-            time.sleep(2)
+            time.sleep(60) # change from 2 to 60s on 22.12.26 as hold time while the sensor warming up.
 
             self.find_and_click(self.path_measurement)
             time.sleep(TOCS_time)
@@ -304,7 +304,7 @@ class Device:
         time.sleep(2)
 
         self.find_and_click(self.path_tocs)
-        time.sleep(20)
+        time.sleep(20) 
 
         pyautogui.hotkey('ctrl', 'o')
         time.sleep(2)
